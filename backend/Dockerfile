@@ -1,9 +1,5 @@
 FROM python:3.14-slim
 
-ARG SETUPTOOLS_VERSION="84.2.1"
-
-RUN python -m pip install --no-cache-dir --upgrade "setuptools==$SETUPTOOLS_VERSION"
-
 WORKDIR /app
 
 COPY requirements.txt .
