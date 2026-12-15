@@ -7,3 +7,4 @@ azure-data-tables == 12.7.0
 azure-ai-documentintelligence == 1.0.2
 pydantic-settings == 2.16.0
 msgpack == 1.2.3
+setuptools == 84.2.1
