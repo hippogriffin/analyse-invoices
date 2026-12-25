@@ -1,5 +1,5 @@
 fastapi == 0.143.1
-uvicorn [standard] == 0.54.0
+uvicorn [standard] ==0.58.0
 python-multipart == 0.0.32
 azure-identity == 1.26
 azure-storage-blob == 12.31.0
